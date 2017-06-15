@@ -1,4 +1,4 @@
-this page describes how to use two cheap generic usb cards to get 2 input and 4 output sound channels simultaneously from supercollider.
+this page describes how to use two cheap generic audio usb cards to get 2 input and 4 output sound channels simultaneously from supercollider.
 
 it is assumed you have [supercolliderStandaloneRPI2](https://github.com/redFrik/supercolliderStandaloneRPI2) installed, have the two usb soundcards connected and is logged in to the pi via ssh.
 
